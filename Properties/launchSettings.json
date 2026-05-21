@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "maquina_expendedora": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
